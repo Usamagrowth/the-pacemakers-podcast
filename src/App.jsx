@@ -1,7 +1,8 @@
 import { Routes, Route} from 'react-router-dom';
 import Navbar from './component/Narbar';
 import Hero from './component/Hero';
-const Home = () => <div><Navbar /> <Hero /></div>
+import AboutSection from './component/AboutSection';
+const Home = () => <div><Navbar /> <Hero /> <AboutSection /></div>
 const Blog = () => <div className="pt-24 p-10">Blog Page Content</div>;
 const About = () => <div className="pt-24 p-10">About Page Content</div>;
 
